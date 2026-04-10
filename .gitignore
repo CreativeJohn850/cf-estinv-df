@@ -1,0 +1,8 @@
+# Ignore everything
+*
+
+# Except these notebooks and README
+!joist_estimates.ipynb
+!joist_invoices.ipynb
+!README.md
+!.gitignore
